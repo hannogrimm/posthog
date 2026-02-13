@@ -76,8 +76,8 @@ catalogs:
       specifier: ~15.4.3
       version: 15.4.3
     posthog-js:
-      specifier: 1.345.2
-      version: 1.345.2
+      specifier: 1.347.2
+      version: 1.347.2
     prettier:
       specifier: ^3.6.2
       version: 3.6.2
@@ -955,7 +955,7 @@ importers:
         specifier: ^2.11.0
         version: 2.11.0
       posthog-js:
-        specifier: 1.347.2
+        specifier: 'catalog:'
         version: 1.347.2
       posthog-js-lite:
         specifier: 4.2.2
@@ -1822,7 +1822,7 @@ importers:
         specifier: 'catalog:'
         version: 3.0.1(kea@4.0.0-pre.3(react@18.3.1))
       posthog-js:
-        specifier: 1.347.2
+        specifier: 'catalog:'
         version: 1.347.2
       react:
         specifier: 18.3.1
@@ -1861,7 +1861,7 @@ importers:
         specifier: 'catalog:'
         version: 0.2.4(kea@4.0.0-pre.3(react@18.3.1))
       posthog-js:
-        specifier: 1.347.2
+        specifier: 'catalog:'
         version: 1.347.2
       react:
         specifier: 18.3.1
@@ -2022,7 +2022,7 @@ importers:
         specifier: 'catalog:'
         version: 3.0.1(kea@4.0.0-pre.3(react@18.3.1))
       posthog-js:
-        specifier: 1.347.2
+        specifier: 'catalog:'
         version: 1.347.2
       react:
         specifier: 18.3.1
@@ -2263,7 +2263,7 @@ importers:
         specifier: 'catalog:'
         version: 3.0.1(kea@4.0.0-pre.3(react@18.3.1))
       posthog-js:
-        specifier: 1.347.2
+        specifier: 'catalog:'
         version: 1.347.2
       prettier:
         specifier: '*'
@@ -2345,7 +2345,7 @@ importers:
         specifier: '*'
         version: 5.4.1
       posthog-js:
-        specifier: 1.347.2
+        specifier: 'catalog:'
         version: 1.347.2
       prettier:
         specifier: '*'
@@ -2666,7 +2666,7 @@ importers:
         specifier: 'catalog:'
         version: 3.4.1(kea@4.0.0-pre.3(react@18.3.1))
       posthog-js:
-        specifier: 1.347.2
+        specifier: 'catalog:'
         version: 1.347.2
       react:
         specifier: 18.3.1
@@ -2738,7 +2738,7 @@ importers:
         specifier: 'catalog:'
         version: 3.0.1(kea@4.0.0-pre.3(react@18.3.1))
       posthog-js:
-        specifier: 1.347.2
+        specifier: 'catalog:'
         version: 1.347.2
       react:
         specifier: 18.3.1
@@ -7430,9 +7430,6 @@ packages:
 
   '@poppinss/exception@1.2.3':
     resolution: {integrity: sha512-dCED+QRChTVatE9ibtoaxc+WkdzOSjYTKi/+uacHWIsfodVfpsueo3+DKpgU5Px8qXjgmXkSvhXvSCz3fnP9lw==}
-
-  '@posthog/core@1.21.0':
-    resolution: {integrity: sha512-0a2JUIX1vhduP2El/6/J8s5AeYAurIoufQGFgMiGnJE5ajd63o9LFocu2vFYYBnIOmy75y4ADNeW8zSl1keEQQ==}
 
   '@posthog/core@1.22.0':
     resolution: {integrity: sha512-WkmOnq95aAOu6yk6r5LWr5cfXsQdpVbWDCwOxQwxSne8YV6GuZET1ziO5toSQXgrgbdcjrSz2/GopAfiL6iiAA==}
@@ -27783,10 +27780,6 @@ snapshots:
       supports-color: 10.2.2
 
   '@poppinss/exception@1.2.3': {}
-
-  '@posthog/core@1.21.0':
-    dependencies:
-      cross-spawn: 7.0.6
 
   '@posthog/core@1.22.0':
     dependencies:
