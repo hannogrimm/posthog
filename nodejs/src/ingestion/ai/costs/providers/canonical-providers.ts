@@ -1,5 +1,5 @@
 // Auto-generated from OpenRouter API - Do not edit manually
-// Generated at: 2026-02-12 10:15:28 UTC
+// Generated at: 2026-02-13 10:13:30 UTC
 
 export type CanonicalProvider =
     | 'default'
@@ -46,7 +46,6 @@ export type CanonicalProvider =
     | 'fireworks-fp8'
     | 'friendli'
     | 'gmicloud-fp8'
-    | 'gmicloud-int4'
     | 'google-ai-studio'
     | 'google-vertex'
     | 'google-vertex-europe'
