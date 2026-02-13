@@ -6,6 +6,7 @@ import { LemonButton, LemonSelect, LemonSelectOptions, Popover, Tooltip } from '
 
 import { AppShortcut } from 'lib/components/AppShortcuts/AppShortcut'
 import { keyBinds } from 'lib/components/AppShortcuts/shortcuts'
+import { useAppShortcut } from 'lib/components/AppShortcuts/useAppShortcut'
 import { DateFilter } from 'lib/components/DateFilter/DateFilter'
 import { CUSTOM_OPTION_KEY } from 'lib/components/DateFilter/types'
 import { FilterBar } from 'lib/components/FilterBar'
@@ -156,6 +157,15 @@ const RevenueAnalyticsPropertyFilters = (): JSX.Element => {
 
     const [displayFilters, setDisplayFilters] = useState(false)
 
+    useAppShortcut({
+        name: 'RevenueAnalyticsFilters',
+        keybind: [keyBinds.filter],
+        intent: 'Toggle filters',
+        interaction: 'function',
+        callback: () => setDisplayFilters((prev) => !prev),
+        scope: Scene.RevenueAnalytics,
+    })
+
     return (
         <div className="flex flex-row gap-2">
             <MaxTool
@@ -206,27 +216,19 @@ const RevenueAnalyticsPropertyFilters = (): JSX.Element => {
                         </div>
                     }
                 >
-                    <AppShortcut
-                        name="RevenueAnalyticsFilters"
-                        keybind={[keyBinds.filter]}
-                        intent="Toggle filters"
-                        interaction="click"
-                        scope={Scene.RevenueAnalytics}
+                    <LemonButton
+                        data-attr="show-revenue-analytics-filters"
+                        icon={
+                            <IconWithCount count={revenueAnalyticsFilter.length} showZero={false}>
+                                <IconFilter />
+                            </IconWithCount>
+                        }
+                        type="secondary"
+                        size="small"
+                        onClick={() => setDisplayFilters((displayFilters) => !displayFilters)}
                     >
-                        <LemonButton
-                            data-attr="show-revenue-analytics-filters"
-                            icon={
-                                <IconWithCount count={revenueAnalyticsFilter.length} showZero={false}>
-                                    <IconFilter />
-                                </IconWithCount>
-                            }
-                            type="secondary"
-                            size="small"
-                            onClick={() => setDisplayFilters((displayFilters) => !displayFilters)}
-                        >
-                            Filters
-                        </LemonButton>
-                    </AppShortcut>
+                        Filters
+                    </LemonButton>
                 </Popover>
             </MaxTool>
 
